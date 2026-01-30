@@ -445,6 +445,8 @@ a {
   cursor: pointer;
   color: inherit;
   font: inherit;
+
+  width: 100%;
 }
 
 .preset-card.is-active {
